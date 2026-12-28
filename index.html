@@ -141,21 +141,76 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;po
 button{touch-action:manipulation}
 @media(min-width:650px){.nav{gap:8px;padding:9px 14px calc(10px + env(safe-area-inset-bottom))}.nav button{min-height:57px;font-size:11px}.subnav{padding-top:16px;padding-bottom:18px}}
 @media(max-width:390px){.brand{font-size:15px}.brand:before{width:28px;height:28px}.nav button{font-size:9px}.nav button svg{width:20px;height:20px}.subnav button{padding:8px 11px}}
+
+/* FIT COACH PRO 3.2 — PREMIUM DASHBOARD COMPONENTS */
+.home-welcome{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:4px 1px 17px}
+.home-welcome .h1{margin:5px 0 5px}
+.welcome-mark{width:62px;height:62px;flex:0 0 62px;border-radius:22px;display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,rgba(203,255,142,.22),rgba(183,243,107,.06) 70%);border:1px solid rgba(183,243,107,.2);box-shadow:0 12px 30px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.07)}
+.welcome-mark svg{width:34px;height:34px;fill:none;stroke:var(--green);stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 7px rgba(183,243,107,.28))}
+.home-metrics{gap:11px;margin-bottom:15px}
+.metric-tile{position:relative;overflow:hidden;min-height:132px;display:flex;flex-direction:column;justify-content:flex-start;gap:5px;padding:15px!important;border:1px solid rgba(157,188,162,.14)}
+.metric-tile:after{content:"";position:absolute;width:92px;height:92px;right:-40px;bottom:-48px;border-radius:50%;background:rgba(183,243,107,.035);pointer-events:none}
+.metric-head{display:flex;align-items:center;gap:8px;min-height:28px}
+.metric-head .small{font-size:10px;font-weight:700;letter-spacing:.2px}
+.icon-bubble{width:28px;height:28px;display:grid;place-items:center;flex:0 0 28px;border-radius:10px;background:rgba(183,243,107,.09);border:1px solid rgba(183,243,107,.13);color:var(--green)}
+.icon-bubble svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.metric-tile .metric{font-size:clamp(25px,7vw,32px);line-height:1.15;letter-spacing:-.8px;margin-top:3px}
+.metric-tile .metric small{font-size:12px;letter-spacing:0}
+.metric-tile .small{font-size:10px;line-height:1.4}
+.metric-tile-highlight{background:linear-gradient(145deg,rgba(37,59,38,.96),rgba(16,28,20,.98));border-color:rgba(183,243,107,.22)}
+.metric-tile .bar{margin-top:5px;height:6px}
+.home-section-title{margin-top:22px}
+.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 18px}
+.quick-tile{position:relative;min-width:0;min-height:82px;padding:13px 11px;display:flex;align-items:center;gap:10px;text-align:left;border-radius:17px;border:1px solid rgba(151,187,157,.15);background:linear-gradient(145deg,rgba(26,39,30,.97),rgba(14,22,17,.98));color:var(--text);box-shadow:0 7px 20px rgba(0,0,0,.14);transition:transform .16s ease,border-color .16s ease,background .16s ease}
+.quick-tile:active{transform:scale(.98);border-color:rgba(183,243,107,.34)}
+.quick-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:12px;background:rgba(183,243,107,.09);color:var(--green)}
+.quick-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.quick-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.quick-copy b{font-size:11px;line-height:1.2;font-weight:800}
+.quick-copy small{font-size:9px;color:var(--muted);line-height:1.25}
+.quick-arrow{margin-left:auto;align-self:flex-start;color:var(--green);font-size:14px;opacity:.75}
+#home .card{border-color:rgba(151,187,157,.15)}
+#home .card h3{letter-spacing:.1px}
+.section-title{display:flex;align-items:center;gap:10px;font-size:15px;letter-spacing:.05px;margin:22px 0 11px}
+.section-title:before{content:"";width:4px;height:17px;flex:0 0 4px;border-radius:5px;background:linear-gradient(180deg,#c8ff85,#72c94b);box-shadow:0 0 10px rgba(183,243,107,.2)}
+.page>.h1{letter-spacing:-.7px}
+.page>.muted{line-height:1.5}
+.card{border:1px solid rgba(151,187,157,.14);box-shadow:0 12px 28px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.018);background:linear-gradient(150deg,rgba(24,35,28,.97),rgba(15,23,18,.98))}
+.card h3{font-size:14px;letter-spacing:.1px}
+.field label{font-size:11px;font-weight:750;letter-spacing:.15px}
+.input,select.input,textarea.input{border-radius:12px;min-height:43px;background:rgba(7,13,9,.58);border-color:rgba(151,187,157,.2)}
+.btn{border-radius:13px;min-height:43px;font-weight:800;letter-spacing:.1px;box-shadow:0 5px 14px rgba(0,0,0,.13)}
+.btn.secondary{box-shadow:none}
+.notice{border-radius:15px;line-height:1.55}
+.tag{border-radius:99px;letter-spacing:.45px;font-size:9px}
+.bar{border-radius:99px;overflow:hidden;background:rgba(255,255,255,.075)}
+.bar i{border-radius:99px}
+#progressDashboard .metric{font-size:clamp(22px,6vw,29px);letter-spacing:-.7px}
+#weightChart svg,#waistChart svg{max-width:100%;height:auto}
+#nutrition .grid:first-of-type .card{min-height:128px}
+#nutrition .grid:first-of-type .metric{font-size:29px;letter-spacing:-.7px}
+@media(min-width:650px){.home-metrics{gap:14px}.metric-tile{min-height:145px;padding:18px!important}.quick-grid{gap:13px}.quick-tile{min-height:92px;padding:15px}.home-welcome{padding-bottom:22px}}
+@media(max-width:390px){.home-welcome{padding-bottom:13px}.welcome-mark{width:52px;height:52px;flex-basis:52px;border-radius:18px}.welcome-mark svg{width:29px;height:29px}.home-metrics{gap:8px}.metric-tile{min-height:125px;padding:12px!important}.metric-head{gap:6px}.metric-head .small{font-size:9px}.quick-grid{gap:8px}.quick-tile{min-height:77px;padding:10px 8px;gap:8px}.quick-icon{width:31px;height:31px;flex-basis:31px}.quick-icon svg{width:18px;height:18px}.quick-copy b{font-size:10px}.quick-copy small{font-size:8px}}
 </style>
 </head>
 <body>
 <header><div><div class="brand">FIT COACH <span>PRO</span></div><div class="sub">IL TUO PERCORSO, UN GIORNO ALLA VOLTA</div></div><div class="pill">● PERSONALE</div></header>
 <main>
 <section id="home" class="page active">
-<div class="eyebrow" id="todayLabel">IL TUO OGGI</div><div class="h1">Ciao! Si riparte. 💪</div><div class="muted">Piccoli passi costanti, risultati reali.</div>
-<div class="grid">
-<div class="card"><div class="small">Peso più recente</div><div class="metric" id="homeWeight">118 <small>kg</small></div><div class="small" id="weightDelta">Punto di partenza</div></div>
-<div class="card"><div class="small">Obiettivo iniziale</div><div class="metric accent" id="homeGoal">112 <small>kg</small></div><div class="small">Primo traguardo</div></div>
-<div class="card"><div class="small">Calorie consumate</div><div class="metric" id="homeCalories">0 <small>/ 2400</small></div><div class="bar"><i id="calBar"></i></div><div class="small">Registrate oggi</div></div>
-<div class="card"><div class="small">Allenamento</div><div class="metric" id="homeWorkout">—</div><div class="small">Sessioni registrate oggi</div></div>
+<div class="home-welcome"><div><div class="eyebrow" id="todayLabel">IL TUO OGGI</div><div class="h1">Ciao! Si riparte.</div><div class="muted">Piccoli passi costanti, risultati reali.</div></div><div class="welcome-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 5 29 18 43 19 32 28 35 42 24 34 13 42 16 28 5 19 19 18Z"/><path d="m18 24 4 4 9-10"/></svg></div></div>
+<div class="grid home-metrics">
+<div class="card metric-tile"><div class="metric-head"><span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17 8 7l4 6 3-4 5 8M4 20h16"/></svg></span><span class="small">Peso più recente</span></div><div class="metric" id="homeWeight">118 <small>kg</small></div><div class="small" id="weightDelta">Punto di partenza</div></div>
+<div class="card metric-tile"><div class="metric-head"><span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 14.8 8.7 21 9.6l-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9Z"/></svg></span><span class="small">Obiettivo iniziale</span></div><div class="metric accent" id="homeGoal">112 <small>kg</small></div><div class="small">Primo traguardo</div></div>
+<div class="card metric-tile metric-tile-highlight"><div class="metric-head"><span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 5 13h6l-1 9 9-12h-6l1-8Z"/></svg></span><span class="small">Calorie consumate</span></div><div class="metric" id="homeCalories">0 <small>/ 2400</small></div><div class="bar"><i id="calBar"></i></div><div class="small">Registrate oggi</div></div>
+<div class="card metric-tile"><div class="metric-head"><span class="icon-bubble" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7v10M3 9v6m15-8v10m3-8v6M6 12h12"/></svg></span><span class="small">Allenamento</span></div><div class="metric" id="homeWorkout">—</div><div class="small">Sessioni registrate oggi</div></div>
 </div>
 <div class="card"><div class="row"><h3>Focus di oggi</h3><span class="tag">FASE INIZIALE</span></div><div class="stack small"><div>✓ Segna ciò che mangi</div><div>✓ Muoviti solo entro una soglia confortevole</div><div>✓ Registra il peso quando previsto, non ossessivamente</div></div></div>
-<div class="section-title">Accesso rapido</div><div class="grid"><button class="btn" onclick="showPage('nutrition')">＋ Registra un pasto</button><button class="btn secondary" onclick="showPage('progress')">＋ Registra il peso</button></div>
+<div class="section-title home-section-title">Vai direttamente a</div><div class="quick-grid">
+<button class="quick-tile" onclick="showPage('nutrition');jumpToSection('mealForm')"><span class="quick-icon"><svg viewBox="0 0 24 24"><path d="M4 4v5a3 3 0 0 0 6 0V4M7 4v16M16 4v16m0-16c2 2 3 4 3 7h-3"/></svg></span><span class="quick-copy"><b>Diario alimentare</b><small>Registra un pasto</small></span><span class="quick-arrow">↗</span></button>
+<button class="quick-tile" onclick="showPage('progress');jumpToSection('weightForm')"><span class="quick-icon"><svg viewBox="0 0 24 24"><path d="M5 19h14M7 19V9a5 5 0 0 1 10 0v10M12 9l2-2"/></svg></span><span class="quick-copy"><b>Nuova pesata</b><small>Aggiorna il peso</small></span><span class="quick-arrow">↗</span></button>
+<button class="quick-tile" onclick="showPage('nutrition');jumpToSection('smartMenuBuilder')"><span class="quick-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16M8 3v4m8 3v4m-5 3v4"/></svg></span><span class="quick-copy"><b>Menu settimanale</b><small>Pianifica i pasti</small></span><span class="quick-arrow">↗</span></button>
+<button class="quick-tile" onclick="showPage('workout');jumpToSection('workoutForm')"><span class="quick-icon"><svg viewBox="0 0 24 24"><path d="M6 7v10M3 9v6m15-8v10m3-8v6M6 12h12"/></svg></span><span class="quick-copy"><b>Attività</b><small>Registra il movimento</small></span><span class="quick-arrow">↗</span></button>
+</div>
 <div class="notice"><b>Nota schiena:</b> hai riferito dolore in più zone, senza diagnosi. Prima di iniziare esercizi di rinforzo, fatti valutare da un medico o fisioterapista. Interrompi ogni movimento che provoca dolore o sintomi irradiati.</div>
 </section>
 <section id="nutrition" class="page"><div class="eyebrow">ALIMENTAZIONE</div><div class="h1">La tua nutrizione</div><div class="muted">Obiettivo giornaliero: <b id="nutritionGoalText">2.400 kcal</b> (modificabile nel Profilo).</div><div class="subnav" aria-label="Navigazione nutrizione"><button onclick="jumpToSection('mealForm')"><span>01</span>Diario</button><button onclick="jumpToSection('adaptiveCard')"><span>02</span>Analisi</button><button onclick="jumpToSection('mealAssistant')"><span>03</span>Assistente</button><button onclick="jumpToSection('pantryManager')"><span>04</span>Dispensa</button><button onclick="jumpToSection('customRecipeBook')"><span>05</span>Ricettario</button><button onclick="jumpToSection('smartMenuBuilder')"><span>06</span>Menu</button><button onclick="jumpToSection('mealList')"><span>07</span>Diario oggi</button></div>
