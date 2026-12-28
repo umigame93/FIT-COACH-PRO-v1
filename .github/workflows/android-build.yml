@@ -32,7 +32,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: npm
 
       - name: Set up Java
         uses: actions/setup-java@v4
@@ -44,7 +43,7 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --no-audit --no-fund
 
       - name: Prepare web assets
         run: npm run prepare:web
@@ -59,6 +58,8 @@ jobs:
         run: |
           test -f android/gradlew
           test -f android/app/src/main/AndroidManifest.xml
+          grep -q 'compileSdkVersion = 36' android/variables.gradle
+          grep -q 'targetSdkVersion = 36' android/variables.gradle
           grep -R "it.umigame93.fitcoachpro" android/app/build.gradle android/app/build.gradle.kts android/app/src/main 2>/dev/null || true
 
       - name: Build APK and Play Store bundle
