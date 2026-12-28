@@ -1,0 +1,9 @@
+{
+  "appId": "it.umigame93.fitcoachpro",
+  "appName": "FIT COACH PRO",
+  "webDir": "www",
+  "backgroundColor": "#080d0b",
+  "android": {
+    "allowMixedContent": false
+  }
+}
